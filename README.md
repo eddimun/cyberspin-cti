@@ -35,7 +35,7 @@ Si las fuentes coinciden en una línea, **identificas la amenaza** y revisas el 
 [Video de demostración](docs/demo_es.mp4)
 
 ## Comentarios e ideas para la v2
-Abre un [Issue](../../issues/new/choose) con tu idea o el error encontrado. También puedes escribir a: **[TU_CORREO_PERSONAL]**
+Abre un [Issue](../../issues/new/choose) con tu idea o el error encontrado. También puedes escribir a: **[raul.munoz.vara@gmail.com]**
 
 ## Historial
 Ver [CHANGELOG.md](CHANGELOG.md).
